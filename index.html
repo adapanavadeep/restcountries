@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>REST Countries Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌍 REST Countries Explorer</h1>
+    <p>Search countries by name or capital</p>
+
+    <div class="search-box">
+        <input 
+            type="text" 
+            id="searchInput" 
+            placeholder="Search by country or capital..."
+        >
+        <button id="searchBtn">Search</button>
+    </div>
+</header>
+
+<main>
+    <div id="countries" class="countries-container"></div>
+</main>
+
+<footer>
+    <p>Powered by REST Countries API v3.1</p>
+</footer>
+
+<!-- ✅ Country Details Modal -->
+<div id="countryModal" class="modal hidden">
+    <div class="modal-content">
+        <span id="closeModal" class="close-btn">&times;</span>
+        <div id="modalBody"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
